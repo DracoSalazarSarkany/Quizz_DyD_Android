@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Quizz</string>
+    <string name="nombre">Escribe tu nombre</string>
+    <string name="btnSiguiente">Siguiente</string>
+    <string name="btnRanking">Ver ranking</string>
+    <string name="btnReinicio">Reiniciar</string>
+    <string name="pregunta1">¿Cuántas caras tiene el dado principal usado en Dragones y Mazmorras?</string>
+    <string name="pregunta2">¿Cómo se llama el director o narrador de la partida?</string>
+    <string name="pregunta3">¿Qué característica determina la puntería con armas a distancia?</string>
+    <string name="pregunta4">¿Cuál es la clase de personaje especializada en lanzar conjuros arcanos mediante estudio y conocimiento?</string>
+    <string name="pregunta5">¿Qué alineamiento representa a alguien que actúa con bondad y sigue las reglas?</string>
+
+    <!--Respuestas pregunta 1-->
+    <string name="pregunta1respuesta1">6 caras</string>
+    <string name="pregunta1respuesta2">10 caras</string>
+    <string name="pregunta1respuesta3">20 caras</string>
+    <string name="pregunta1respuesta4">12 caras</string>
+
+    <!--Respuestas pregunta 2-->
+    <string name="pregunta2respuesta1">El Dungeon Master (DM)</string>
+    <string name="pregunta2respuesta2">Jugador principal</string>
+    <string name="pregunta2respuesta3">Guardián del Portal</string>
+    <string name="pregunta2respuesta4">Señor del Tesoro</string>
+
+    <!--Respuestas pregunta 3-->
+    <string name="pregunta3respuesta1">Fuerza</string>
+    <string name="pregunta3respuesta2">Destreza</string>
+    <string name="pregunta3respuesta3">Constitución</string>
+    <string name="pregunta3respuesta4">Sabiduría</string>
+
+    <!--Respuestas pregunta 4-->
+    <string name="pregunta4respuesta1">Hechicero</string>
+    <string name="pregunta4respuesta2">Brujo</string>
+    <string name="pregunta4respuesta3">Bardo</string>
+    <string name="pregunta4respuesta4">Mago</string>
+
+    <!--Respuestas pregunta 5-->
+    <string name="pregunta5respuesta1">Legal Bueno</string>
+    <string name="pregunta5respuesta2">Caótico Bueno</string>
+    <string name="pregunta5respuesta3">Neutral Bueno</string>
+    <string name="pregunta5respuesta4">Legal Malvado</string>
+
+    <!--Pantalla final-->
+    <string name="acertadas">Esta es tu puntuación </string>
+    <string name="getNombre">nombre</string>
+    <string name="puntuacion">numero</string>
+
+    <!--Pantalla Ranking-->
+    <string name="ranking">RANKING</string>
+    
+
+</resources>
